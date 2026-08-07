@@ -6,7 +6,7 @@ package {
 }
 android_app_import {
     name: "CaramelVanillaAuroraStore",
-    apk: "AuroraStore/AuroraStore-4.8.1.apk",
+    apk: "AuroraStore/AuroraStore-4.8.3.apk",
     // Preserve the F-Droid/Aurora signature so Aurora can update itself.
     presigned: true,
     product_specific: true,

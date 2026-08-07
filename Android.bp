@@ -9,6 +9,11 @@ android_app_import {
     apk: "AuroraStore/AuroraStore-4.8.3.apk",
     // Preserve the F-Droid/Aurora signature so Aurora can update itself.
     presigned: true,
+    preprocessed: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
     product_specific: true,
     licenses: ["vendor_radiosound_aurora_store_license"],
 }
